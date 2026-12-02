@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Brightway project data (large, machine-specific)
+brightway_projects/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
